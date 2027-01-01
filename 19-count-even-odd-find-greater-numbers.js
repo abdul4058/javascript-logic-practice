@@ -19,7 +19,7 @@
 // console.log("Even:", result.even, "Odd:", result.odd);
 
 function findLargest(a, b, c){
-    if (a === b && b === c && a === c) {
+    if (a === b && b === c) {
         return "All numbers are equal";
     }else if(a > b && a > c){
         return a + " is the largest number";
